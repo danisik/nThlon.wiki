@@ -6,7 +6,7 @@
 
 ## Screenshoty:
 
-13.3.
+13.3. - První návrh vzhledu app
 
 <a href="https://ibb.co/jsgMFH"><img src="https://preview.ibb.co/kmh6hx/prvni.png" alt="prvni" border="0" /></a>
 
