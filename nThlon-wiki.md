@@ -11,7 +11,7 @@
 <a href="https://ibb.co/jsgMFH"><img src="https://preview.ibb.co/kmh6hx/prvni.png" alt="prvni" border="0" /></a>
 
 
-### 28.3. - Druhý návrh vzhledu app - finální 
+### 28.3. - Druhý návrh vzhledu app - finální
 
 **Nastavení**
 
@@ -21,6 +21,15 @@
 
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/j4gqH7/start.png" alt="start" border="0" /></a>
 
+### 6.4 - Screenshoty z aplikace
+
+**Nastavení**
+
+"odkaz"
+
+**Průběh app**
+
+"odkaz"
 
 # Popis funkčnosti aplikace:
 
