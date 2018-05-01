@@ -4,9 +4,39 @@
 
 # Popis funkčnosti aplikace:
 
-**Nastavení** - v záložce "Nastavení" máme 3 podzáložky (názvy disciplín - Běh/Plavání/Kolo). Po rozkliknutí kterékoliv disciplíny máme na výběr ze tří možností, nastavení limitu tepu (po přesažení aktuálního tepu při dané disciplíně hodinky zapípají, horní i dolní mez), a nastavení parametrů, které se budou zobrazovat při startu aplikace u dané disciplíny.
+## Nastavení
 
-**Start** - v záložce "Start" si vybereme jednotlivé disciplíny přesně tak, jak budeme chtít aby disciplíny šli za sebou v pořadí. Po startu aplikace (první disciplíny) lze sledovat celkový čas, čas aktuální disciplíny a zvolené parametry. Pomocí pravého tlačítka na hodinkách se lze posouvat (pouze vpřed) mezi disciplínami. Na poslední obrazovce se zobrazuje celkový čas a jednotlivé časy všech disciplín.
+V záložce "Nastavení" máme 3 podzáložky (názvy disciplín - Běh/Plavání/Kolo). Po rozkliknutí kterékoliv disciplíny máme na výběr ze tří možností, nastavení limitu tepu (po přesažení aktuálního tepu při dané disciplíně hodinky zapípají, horní i dolní mez), a nastavení parametrů, které se budou zobrazovat při startu aplikace u dané disciplíny.
+
+## Start
+V záložce "Start" si vybereme jednotlivé disciplíny přesně tak, jak budeme chtít aby disciplíny šli za sebou v pořadí. Po startu aplikace (první disciplíny) lze sledovat celkový čas, čas aktuální disciplíny a zvolené parametry. Pomocí pravého tlačítka na hodinkách se lze posouvat (pouze vpřed) mezi disciplínami. Na poslední obrazovce se zobrazuje celkový čas a jednotlivé časy všech disciplín.
+
+## Zobrazované parametry
+
+### Běh
+**_Rychlost_** (min/km) / **_Průměrná rychlost_** (min/km)
+
+**_Tep_** (tepů/min) / **_Průměrný tep_** (tepů/min)
+
+**_Nastoupané metry_** (m)
+
+**_Uběhnutá vzdálenost_** (km)
+
+### Kolo
+**_Rychlost_** (km/h) / **_Průměrná rychlost_** (km/h)
+
+**_Tep_** (tepů/min) / **_Průměrný tep_** (tepů/min)
+
+**_Nastoupané metry_** (m)
+
+**_Ujetá vzdálenost_** (km)
+
+### Plavání
+**_Rychlost_** (min:sec/100m) / **_Průměrná rychlost_** (min:sec/100m)
+
+**_Tep_** (tepů/min) / **_Průměrný tep_** (tepů/min)
+
+**_Uplavaná vzdálenost_** (km)
 
 # Screenshoty:
 
@@ -15,7 +45,7 @@
 <a href="https://ibb.co/jsgMFH"><img src="https://preview.ibb.co/kmh6hx/prvni.png" alt="prvni" border="0" /></a>
 
 
-### 28.3. - Druhý návrh vzhledu app - finální
+### 28.3. - Druhý návrh vzhledu app
 
 **Nastavení**
 
@@ -42,3 +72,5 @@
 20.2. - První schůzka se specifikátorem - co se očekává od aplikace, nároky, požadavky
 
 19.3. - Druhá schůzka se specifikátorem a zadavatelem - předvedení DSP + podepsání prohlášení + případná dospecifikace 
+
+11.5. - Třetí schůzka - předvedení app + podepsání smlouvy o převzetí
