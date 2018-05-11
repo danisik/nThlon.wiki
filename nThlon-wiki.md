@@ -61,7 +61,7 @@ V záložce "Start" si vybereme jednotlivé disciplíny přesně tak, jak budeme
 
 **Dokument objektové analýzy** - [DOA](https://drive.google.com/open?id=1Dvls65OKYewFx_JJWCFJcAbTqzxBgJMk)
 
-**Testovací scénáře** - [Test_scenare](https://drive.google.com/open?id=1soxuK5ymq-HPdE0X97X8ueY2cMB9TBXk)
+**Testovací scénáře** - [Test_scenare](https://drive.google.com/open?id=1XmsylMiAPIjoaaEw8C0OTIszhFxc9Ec0)
 
 **Hrubý projektový plán (Ganttův diagram)** - [HPP](https://drive.google.com/open?id=1M0SUPLoHu5b7A7odHIrjWTymf_oILjVH)
 
