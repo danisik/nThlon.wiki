@@ -67,6 +67,8 @@ V záložce "Start" si vybereme jednotlivé disciplíny přesně tak, jak budeme
 
 **Původní požadavky** - [Pozadavky](https://drive.google.com/open?id=1oCRhlGOTH3TVpav_QSFiEVtiFpBtmOwz)
 
+**Uživatelská dokumentace** - [Uzivatelska_dokumentace](https://drive.google.com/open?id=1hnULnmJkkI4N4B0uKI4W2nCkgkbV8y6u)
+
 # Schůzky:
 
 20.2. - První schůzka se specifikátorem - co se očekává od aplikace, nároky, požadavky
