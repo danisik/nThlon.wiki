@@ -9,9 +9,9 @@
 V záložce "Nastavení" máme 3 podzáložky (názvy disciplín - Běh/Plavání/Kolo). Po rozkliknutí kterékoliv disciplíny máme na výběr ze tří možností, nastavení limitu tepu (po přesažení aktuálního tepu při dané disciplíně hodinky zapípají, horní i dolní mez), a nastavení parametrů, které se budou zobrazovat při startu aplikace u dané disciplíny.
 
 ## Start
-Při zmáčknutí pravého tlačítka na prvním screenu (hned po zapnutí aplikace) máme dvě možnosti. První možnost je taková, že si vybereme jednotlivé disciplíny přesně tak, jak budeme chtít aby disciplíny šli za sebou v pořadí (při prvním spuštění aplikace se nám vybírání disciplín zobrazí hned, při dalších spuštěních nám nejdříve vyskočí screen zda chceme zanechat původní seznam, stiskneme levé tlačítko pro výběr nového seznamu). Po startu aplikace (první disciplíny) lze sledovat celkový čas, čas aktuální disciplíny a zvolené parametry. Pomocí pravého tlačítka na hodinkách se lze posouvat (pouze vpřed) mezi disciplínami. Na poslední obrazovce se zobrazuje celkový čas a jednotlivé časy všech disciplín.
+Při zmáčknutí pravého tlačítka na prvním screenu (hned po zapnutí aplikace) máme dvě možnosti. První možnost je taková, že si vybereme jednotlivé disciplíny přesně tak, jak budeme chtít aby disciplíny šli za sebou v pořadí (při prvním spuštění aplikace se nám vybírání disciplín zobrazí hned, při dalších spuštěních nám nejdříve vyskočí screen s vypsaným seznamem disciplín použitým při minulém spuštění, stiskneme levé tlačítko pro výběr nového seznamu). Po vybrání disciplín jsou navolené disciplíny zobrazeny. Po startu aplikace (první disciplíny) lze sledovat celkový čas, čas aktuální disciplíny a zvolené parametry. Pomocí pravého tlačítka na hodinkách se lze posouvat (pouze vpřed) mezi disciplínami. Na poslední obrazovce se zobrazuje celkový čas a jednotlivé časy všech disciplín.
 
-U druhé možnosti je zachovat starý seznam disciplín, který byl navolen při posledním spuštění aplikace (při zapnutí aplikace klikneme na pravé tlačítko, kde se nám poté zobrazí screen zda chceme zachovat poslední seznam, stiskneme pravé tlačítko pro potvrzení).
+U druhé možnosti je zachovat starý seznam disciplín, který byl navolen při posledním spuštění aplikace (při zapnutí aplikace klikneme na pravé tlačítko, kde nám nejdříve vyskočí screen s vypsaným seznamem disciplín použitým při minulém spuštění, stiskneme pravé tlačítko pro potvrzení).
 
 ## Zobrazované parametry
 
@@ -72,7 +72,7 @@ Finální vzhled aplikace lze vidět v uživatelské dokumentaci.
 
 **Původní požadavky** - [Pozadavky](https://drive.google.com/open?id=1oCRhlGOTH3TVpav_QSFiEVtiFpBtmOwz)
 
-**Uživatelská dokumentace** - [Uzivatelska_dokumentace](https://drive.google.com/open?id=1SMovKv9T774414fWRvttFgHixw8Vw6KZ)
+**Uživatelská dokumentace** - [Uzivatelska_dokumentace](https://drive.google.com/open?id=1TJjGAi73IJzBepYoRq0-5WD8Gjmwg7jX)
 
 # Schůzky:
 
