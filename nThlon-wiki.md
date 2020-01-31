@@ -60,20 +60,6 @@ U druhé možnosti je zachovat starý seznam disciplín, který byl navolen při
 ### XX.XX. - Třetí návrh vzhledu app (finální)
 Finální vzhled aplikace lze vidět v uživatelské dokumentaci.
 
-# Dokumenty
-
-**Dokument specifikace požadavků** - [DSP](https://drive.google.com/open?id=1MCcdp9GeNcSyc5n-GswLs7GrV4rf3DJr)
-
-**Dokument objektové analýzy** - [DOA](https://drive.google.com/open?id=1Dvls65OKYewFx_JJWCFJcAbTqzxBgJMk)
-
-**Testovací scénáře** - [Test_scenare](https://drive.google.com/open?id=19XDhW6NM_x0TvYTZv79sQY8Y9HwdNoMw)
-
-**Hrubý projektový plán (Ganttův diagram)** - [HPP](https://drive.google.com/open?id=1M0SUPLoHu5b7A7odHIrjWTymf_oILjVH)
-
-**Původní požadavky** - [Pozadavky](https://drive.google.com/open?id=1oCRhlGOTH3TVpav_QSFiEVtiFpBtmOwz)
-
-**Uživatelská dokumentace** - [Uzivatelska_dokumentace](https://drive.google.com/open?id=1TJjGAi73IJzBepYoRq0-5WD8Gjmwg7jX)
-
 # Schůzky:
 
 20.2. - První schůzka se specifikátorem - co se očekává od aplikace, nároky, požadavky
